@@ -12,7 +12,7 @@ Jérôme Verkyndt | JeromeVerkyndt | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Le projet à réaliser pour le client est un jeu qui permettrait à un groupe d'amis de réaliser des missions IRL entre eux pendant une semaine de vacances, par exemple pour créer une petite compétition amusante entre potes. Ce site web permettra la gestion des missions à réaliser par chaque joueur ainsi que le classement des points de chaque joueur dans leur avancement des missions. Les joueurs pourraient proposer aussi des missions à faire entre eux. Ce site sert un peu de gestionnaire de parti, car le jeu se déroule dans la réalité.
 
 ## Technologies choisies
 

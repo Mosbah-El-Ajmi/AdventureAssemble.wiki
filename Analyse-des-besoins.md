@@ -42,7 +42,13 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 Théo Legros et ses amis ont eu l'idée d'un jeu de mission IRL, mais où toute la partie serait gérée par un site Web. N'ayant pas trop le temps, c'est pour cela qu'il nous a demandé de réaliser ce projet. Il n'a encore rien réalisé de son côté à part l'idée du fonctionnement du site (les différents menus et pages) et ainsi que quelques idées de type de mission (mission avec photo, etc.).
 ## 2.2. Description du besoin 
 
-_[claire et complète + comment il se débrouille actuellement]_
+Actuellement, le client n'a encore rien de fait, même pas un début de site, c'est pour cela que nous partons d'une feuille blanche et que nous devons donc tout réaliser nous-mêmes et qu'il nous a laissé le choix des technologies. 
+Pour ce projet, nous devons donc réaliser un site web avec un menu principal permettant de créer et/ou de se connecter à son compte, pour pouvoir avoir accès à un menu nous montrant l'ensemble des parties dans les qu'elle nous sommes inscrits et aussi la possibilité de créer de nouvelles parties et d'y inviter des amis.
+Une fois dans une partie, on doit avoir accès à différents menus.
+* Un permettant de voir les missions que l'on doit réaliser avec le temps restant, avec aussi un moyen de les valider (soit via un bouton ou avec une photo). Dans ce même menu, il sera possible de confirmer la réalisation d'une mission d'un autre joueur.
+* Un menu avec le classement des participants montrant leur point et aussi un dashboard avec toutes les missions déjà réalisées ainsi que leur détaille.
+* Un autre menu pour créer des missions personnalisées et les proposer à un joueur souhaité.
+
 
 ## 2.3. Solution imaginée avec le client 
 

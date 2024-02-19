@@ -39,7 +39,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 # 2. Description du Projet
 
 ## 2.1 Contexte
-
+Théo Legros et ses amis ont eu l'idée d'un jeu de mission IRL, mais où toute la partie serait gérée par un site Web. N'ayant pas trop le temps, c'est pour cela qu'il nous a demandé de réaliser ce projet. Il n'a encore rien réalisé de son côté à part l'idée du fonctionnement du site (les différents menus et pages) et ainsi que quelques idées de type de mission (mission avec photo, etc.).
 ## 2.2. Description du besoin 
 
 _[claire et complète + comment il se débrouille actuellement]_

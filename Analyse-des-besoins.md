@@ -31,7 +31,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+| 16/02        | Le projet dans sa globalité |                    |
 |              |                       |                    |
 |              |                       |                    |
 

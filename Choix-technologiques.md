@@ -23,7 +23,7 @@
 
 # 2. Backend : base de données
 
-**[Technologies choisies avec justification]**
+**base de données relationnel en sql (technologie pas encore trouvé)**
 
 ## 2.1 Justification du choix 
 

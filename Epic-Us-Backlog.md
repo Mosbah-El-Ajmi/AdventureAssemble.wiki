@@ -21,6 +21,31 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
+### Mosbah El-Ajmi
+
+L'EPIC "Possibilité de proposer des missions à des joueurs" vise à nous permettre, en tant qu'utilisateurs du site web, de créer et de soumettre des missions pour que d'autres joueurs puissent les accomplir. Ces missions peuvent être des défis amusants, des tâches créatives ou des activités spécifiques à réaliser dans la vie réelle pendant la durée du jeu.
+Fonctionnalités à inclure :
+
+**Formulaire de proposition de mission** :
+Nous créerons un formulaire nous permettant de saisir les détails de la mission que nous souhaitons proposer. Ceci pourrait inclure un titre de mission, une description détaillée de la tâche à accomplir, des règles ou des instructions spécifiques, une estimation de la durée nécessaire, etc.
+
+**Catégorisation des missions ** :
+Nous offrirons aux utilisateurs la possibilité de sélectionner une catégorie ou un thème pour leur mission, tels que "Défis physiques", "Créativité artistique", "Exploration urbaine", etc. Cela permettra aux joueurs de rechercher et de choisir des missions qui correspondent à leurs intérêts.
+
+**Validation des missions par les administrateurs** :
+Nous mettrons en place un processus de validation où les missions proposées seront examinées par les administrateurs du site avant d'être publiées. Cela garantira que les missions respectent les directives de jeu et ne contiennent aucun contenu inapproprié.
+
+**Publication des missions approuvées** :
+Une fois qu'une mission est approuvée, elle sera publiée sur la plateforme et deviendra disponible pour que les autres joueurs puissent la découvrir et la sélectionner.
+
+**Interaction avec les missions proposées** :
+Nous permettrons aux utilisateurs de commenter, de noter ou de poser des questions sur les missions proposées. Cela encouragera l'engagement et facilitera la communication entre les joueurs et les créateurs de missions.
+
+**Historique des missions proposées** :
+Nous garderons une trace de toutes les missions proposées, qu'elles soient approuvées ou non, dans un historique consultable pour référence future.
+
+
+
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._

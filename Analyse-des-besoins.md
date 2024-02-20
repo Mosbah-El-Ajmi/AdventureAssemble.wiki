@@ -18,7 +18,7 @@
  
 ## 1.1 Présentation du client 
 
-Théo Legros est un étudiant en ingénierie civile qui, avec ses amis, a élaboré l'idée d'un jeu de mission entre amis ou toute la partie serait gérée par un site web. N'ayant pas le temps de le réaliser, c'est pour ça que lui et ses amis nous demandent de le réaliser.
+Théo Legros est un étudiant en ingénierie civil qui, avec ses amis, a élaboré l'idée d'un jeu de mission entre amis ou toute la partie serait gérée par un site web. N'ayant pas le temps de le réaliser, c'est pour ça que lui et ses amis nous demandent de le réaliser.
 
 ## 1.2 Contacts avec le client
 

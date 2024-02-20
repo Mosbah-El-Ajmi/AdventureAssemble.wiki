@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Jérôme Verkyndt | JeromeVerkyndt | [Lien US] | [Lien US] 
+Jérôme Verkyndt | JeromeVerkyndt | [Gestion des missions](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/issues/1) | [Lien US] 
 Harmanpreet SINGH | Harman2a | [Lien US] | [Lien US] 
 [nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US] 

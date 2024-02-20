@@ -73,7 +73,8 @@ Le développement de ce projet offre plusieurs avantages significatifs et une va
 
 ## 2.5. Contraintes 
 
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+* L'application doit être une interface web.
+* Site utilisable sur mobile donc pas trop lourd en ressources ou en données
 
 ## 2.6. Alternatives existantes
  
@@ -81,8 +82,10 @@ _[avec comparaisons d'autres applications similaires existantes + mise en valeur
 
 ## 2.7. Objectifs long terme de ce projet 
 
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
+Le but principal est d'avoir une app fonctionnelle et suffisamment riche en fonctionnalités à la fin du semestre pour qu'il soit amusant d'y jouer.
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
-_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
+Nous visons un design optimisé pour mobile mais qui s'adapte aussi à des écrans plus grands.
+
+Comme expliqué plus haut, il devrait y avoir trois interfaces principales : la page d'accueil, la page des missions et la page du classement

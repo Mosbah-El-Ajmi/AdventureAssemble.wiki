@@ -74,7 +74,7 @@ Le développement de ce projet offre plusieurs avantages significatifs et une va
 ## 2.5. Contraintes 
 
 * L'application doit être une interface web.
-* Site utilisable sur mobile donc pas trop lourd en ressources ou en données
+* Site utilisable sur mobile donc pas trop lourd en ressources ou en données.
 
 ## 2.6. Alternatives existantes
  
@@ -88,4 +88,4 @@ Le but principal est d'avoir une app fonctionnelle et suffisamment riche en fonc
 
 Nous visons un design optimisé pour mobile mais qui s'adapte aussi à des écrans plus grands.
 
-Comme expliqué plus haut, il devrait y avoir trois interfaces principales : la page d'accueil, la page des missions et la page du classement
+Comme expliqué plus haut, il devrait y avoir trois interfaces principales : la page d'accueil, la page des missions et la page du classement.

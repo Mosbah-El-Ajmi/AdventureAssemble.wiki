@@ -52,10 +52,24 @@ Une fois dans une partie, on doit avoir accès à différents menus.
 
 ## 2.3. Solution imaginée avec le client 
 
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+L'objectif principal du projet est de développer un site internet offrant une expérience immersive et conviviale aux joueurs participant au jeu de mission IRL. Et offrir une vision concrète du design et de la fonctionnalité du site, facilitant ainsi la communication entre nous et notre client, Théo Legrand. 
+
+Nous avons imaginé ces solutions/maquettes qui pourraient détailler chaque écran et fonctionnalité pour assurer une compréhension claire des différentes parties du site :  
+
+* Page d'accueil : Une présentation attractive du concept du jeu, tels que la création de compte, la connexion et l'accès aux différentes parties du site.
+* Écrans de Mission : Modèles illustrant le détail des missions, le temps restant, les moyens de validation (bouton ou photo), et la confirmation des missions des autres joueurs.
+* Classement et Tableau de bord : Écrans présentant le classement des participants, leurs points, et un tableau de bord récapitulatif des missions réalisées.
+* Création de Missions Personnalisées : Une interface permettant aux joueurs de créer des missions sur mesure, avec des options de personnalisation et la possibilité de proposer ces missions à des joueurs spécifiques.
+
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
-_En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
+Le développement de ce projet offre plusieurs avantages significatifs et une valeur ajoutée significative pour le client tels que :
+* Expérience de jeu unique : La création d’un jeu de mission IRL basé sur un site Web offre une expérience de jeu innovante et unique. Cela répond au besoin du client d’offrir quelque chose de différent, en intégrant la technologie Web aux activités en personne.
+* Flexibilité et personnalisation : Le projet permet au client et aux joueurs de bénéficier d’une flexibilité totale. Avec la possibilité de créer des missions personnalisées, d’inviter des amis et de choisir parmi différents types de missions, le jeu s’adapte aux préférences de chaque utilisateur.
+* Interaction sociale : En se concentrant sur la création de jeux, l’invitation d’amis et la confirmation de missions entre les joueurs, le projet favorise une interaction sociale dynamique. Cela répond au besoin du client de fournir une expérience de jeu qui renforce les liens entre les participants.
+* Gestion facile : Le site Web offre une interface conviviale pour gérer les jeux et les missions. Des fonctionnalités telles que la validation de la mission, le classement des participants et le tableau de bord simplifient la gestion globale du jeu.
+* Potentiel de monétisation : Selon les objectifs du client, il peut y avoir des opportunités de monétisation, que ce soit par le biais de fonctionnalités premium, de publicité ciblée ou d’autres modèles d’affaires.
+
 
 ## 2.5. Contraintes 
 

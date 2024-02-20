@@ -29,7 +29,7 @@ Fonctionnalités à inclure :
 **Formulaire de proposition de mission** :
 Nous créerons un formulaire nous permettant de saisir les détails de la mission que nous souhaitons proposer. Ceci pourrait inclure un titre de mission, une description détaillée de la tâche à accomplir, des règles ou des instructions spécifiques, une estimation de la durée nécessaire, etc.
 
-**Catégorisation des missions ** :
+**Catégorisation des missions** :
 Nous offrirons aux utilisateurs la possibilité de sélectionner une catégorie ou un thème pour leur mission, tels que "Défis physiques", "Créativité artistique", "Exploration urbaine", etc. Cela permettra aux joueurs de rechercher et de choisir des missions qui correspondent à leurs intérêts.
 
 **Validation des missions par les administrateurs** :

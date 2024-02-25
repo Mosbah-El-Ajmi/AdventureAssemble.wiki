@@ -16,8 +16,8 @@ Le projet à réaliser pour le client est un jeu qui permettrait à un groupe d'
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : NodeJS
+* Frontend : React
 * ... 
 
 ## Site du projet

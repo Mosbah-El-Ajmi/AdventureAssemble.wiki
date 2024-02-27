@@ -88,6 +88,24 @@ Nous offrons des récompenses spéciales aux joueurs les mieux classés. Cela pe
 **Personnalisation du Tableau de Bord:**
 Nous permettons aux joueurs de personnaliser leur propre tableau de bord en choisissant les informations qu'ils souhaitent voir en priorité. Un tableau de bord sur mesure crée une expérience utilisateur unique et adaptée à chaque joueur.
 
+### Louis Abraham
+
+Cette EPIC concerne la création d'une partie du jeu. Elle se fait en plusieurs étapes :
+
+**Création de la partie en elle même :**
+    Le premier joueur, depuis l'app web peut générer la partie et en configurer les paramètres. Il lui est ensuite demandé de confirmer la création avec un résumé de la partie créée.
+
+**Générer une URL :**
+    Une fois la création confirmée, la partie en cours reçoit un chemin dédié sous l'URL du site. Le créateur et redirigé vers ce chemin.
+
+**Générer un QR code :**
+    En même temps un QR code est généré, pour pouvoir plus facilement partager la partie aux autres joueurs. Il est affiché en grand sur la page d'accueil de la partie
+
+**Inscription des joueurs :**
+    Quand un joueur entre le lien dans un navigateur ou scanne le QR code, la page d'accueil de la partie lui propose de s'y inscrire en créant un compte ou en utilisant sont compte s'il en a déjà un
+
+**Début de la partie :**
+    Une fois tous les joueurs inscrits, le créateur de la partie peut valider et faire démarrer la partie via un bouton. Le jeu commence à ce moment. Il est aussi possible de supprimer la partie si une erreur a été faite ou s'ils changent d'avis.
 
 # 3. User Stories
 

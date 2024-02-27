@@ -67,6 +67,26 @@ Ces événements consisteront en des missions spéciales accessibles à tous les
 Le joueur qui réussit la mission en premier remportera l'événement, recevant des points supplémentaires et d'autres récompenses spéciales (à déterminer).
 Les détails de l'événement, tels que la nature de la mission, la durée restante, et les récompenses potentielles, seront clairement affichés sur la page principale de gestion des missions.
 
+### Harmanpreet SINGH
+Avec L'EPIC "Classement des Joueurs avec Dashboard", le classement des joueurs devient une partie intégrante de l'expérience de jeu, stimulant la compétition saine et fournissant des incitations constantes à l'amélioration. Le tableau de bord devient le centre nerveux où les joueurs suivent leur progression et se mesurent les uns aux autres. Qui contient les fonctionnalités suivantes:
+
+**Tableau de Classement:**
+Un tableau de classement élégant et informatif, affichant les joueurs en fonction de leurs performances. Les critères de classement inclurent le nombre total de points, le nombre de missions accomplies, ou d'autres statistiques pertinentes. Crée une compétition amicale et stimule l'émulation entre les joueurs.
+
+**Filtres Personnalisés:**
+Nous ajoutons une touche de personnalisation en permettant aux joueurs de filtrer le tableau selon différents critères. Ils pourraient choisir de voir le classement hebdomadaire, mensuel, ou même personnaliser leurs propres filtres pour une vision plus précise de leurs performances.
+
+**Graphiques et Statistiques:**
+Nous Intégrons des graphiques interactifs et des statistiques détaillées dans le tableau de bord. Les joueurs peuvent ainsi visualiser leur progression au fil du temps. Cela ajoute une dimension analytique à l'expérience, permettant aux joueurs de comprendre leurs forces et faiblesses.
+
+**Notifications de Changements de Classement:**
+Le offrirons un système des notifications en temps réel pour informer les joueurs lorsqu'ils montent ou descendent dans le classement. Cette fonction crée une dynamique compétitive constante, suscitant l'excitation à chaque évolution dans le tableau.
+
+**Récompenses pour les Meilleurs Joueurs:**
+Nous offrons des récompenses spéciales aux joueurs les mieux classés. Cela peut inclure des avantages in-game, des badges honorifiques, ou même des éléments exclusifs. Les récompenses ajoutent une motivation supplémentaire pour exceller dans le jeu.
+
+**Personnalisation du Tableau de Bord:**
+Nous permettons aux joueurs de personnaliser leur propre tableau de bord en choisissant les informations qu'ils souhaitent voir en priorité. Un tableau de bord sur mesure crée une expérience utilisateur unique et adaptée à chaque joueur.
 
 
 # 3. User Stories

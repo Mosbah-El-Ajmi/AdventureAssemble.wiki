@@ -45,6 +45,29 @@ Nous permettrons aux utilisateurs de commenter, de noter ou de poser des questio
 Nous garderons une trace de toutes les missions proposées, qu'elles soient approuvées ou non, dans un historique consultable pour référence future.
 
 
+### Verkyndt Jérôme
+
+L'épic à développer est une page web dédiée à la gestion des missions pour le jeu. Cette page fournira aux joueurs une interface intuitive pour visualiser, valider et confirmer les missions assignées. Voici les fonctionnalités principales de cette plateforme :
+
+**Affichage des Missions** :
+La page affichera une liste complète des missions attribuées au joueur.
+Chaque mission sera accompagnée d'informations telles que le temps restant pour la compléter, les points qu'elle rapporte, et d'autres détails pertinents.
+
+**Validation des Missions** :
+Le joueur aura la possibilité de valider ses missions directement à partir de cette page.
+La validation pourra se faire soit en appuyant sur un bouton dédié si aucune preuve n'est requise, soit en fournissant une photo comme confirmation si cela est nécessaire pour certaines missions.
+
+**Confirmation des Missions des Autres Joueurs** :
+Un aspect unique de cette plateforme est la fonctionnalité qui demande au joueur de confirmer la validation des missions d'autres joueurs de la partie.
+Cela permettra une autonomie pour les joueurs puisqu'il n'y aura pas besoin d'un admin (qui ne joue pas) pour vérifier le bon déroulement des missions.
+
+**Événements** :
+De manière périodique, des événements compétitifs seront annoncés sur la plateforme pour tous les joueurs de la même partie.
+Ces événements consisteront en des missions spéciales accessibles à tous les joueurs en même temps.
+Le joueur qui réussit la mission en premier remportera l'événement, recevant des points supplémentaires et d'autres récompenses spéciales (à déterminer).
+Les détails de l'événement, tels que la nature de la mission, la durée restante, et les récompenses potentielles, seront clairement affichés sur la page principale de gestion des missions.
+
+
 
 # 3. User Stories
 

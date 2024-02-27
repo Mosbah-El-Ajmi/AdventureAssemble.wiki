@@ -19,6 +19,8 @@
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
+***Le schéma de la db est un croquis, il peut encore changer.***
+
 ![IMG_8045](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/assets/92804246/0c8a8293-6666-411f-aee4-890206d4fd8a)
 
 Pour notre base de données, nous voudrions partir sur une base de données relationnelle.

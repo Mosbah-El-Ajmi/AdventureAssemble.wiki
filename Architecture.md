@@ -19,19 +19,19 @@
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
-***Le schéma de la db est un croquis, il peut encore changer.***
-
-![IMG_8045](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/assets/92804246/0c8a8293-6666-411f-aee4-890206d4fd8a)
-
-Pour notre base de données, nous voudrions partir sur une base de données relationnelle.
-Dans cette base de donnée, il y aurait les utilisateurs qui pourraient être dans une ou plusieurs parties. Dans ces parties, il y aurait les joueurs avec la liste de leur mission à faire et à faire ainsi que leurs points totaux. Donc, chaque joueur de la partie serait relié à leur liste de missions, qui elle se compose des missions de base, des missions ajoutées par les joueurs et des missions d'évènement. Pour les missions personnalisées, on aurait le joueur à qui elle est destinée et aussi le joueur qui l'a créée. Pour toutes les missions, on aurait le mode de validation (photos ou autre) et les points qu'elle donne une fois validée.
-
 # 2. Schémas, diagrammes et infos
 
 ## 2.1 Diagrammes liés à la base de données
 
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
+
+***Le schéma de la db est un croquis, il peut encore changer.***
+
+![IMG_8045](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/assets/92804246/0c8a8293-6666-411f-aee4-890206d4fd8a)
+
+Pour notre base de données, nous voudrions partir sur une base de données relationnelle.
+Dans cette base de donnée, il y aurait les utilisateurs qui pourraient être dans une ou plusieurs parties. Dans ces parties, il y aurait les joueurs avec la liste de leur mission à faire et à faire ainsi que leurs points totaux. Donc, chaque joueur de la partie serait relié à leur liste de missions, qui elle se compose des missions de base, des missions ajoutées par les joueurs et des missions d'évènement. Pour les missions personnalisées, on aurait le joueur à qui elle est destinée et aussi le joueur qui l'a créée. Pour toutes les missions, on aurait le mode de validation (photos ou autre) et les points qu'elle donne une fois validée.
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 

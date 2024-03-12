@@ -48,9 +48,11 @@ Pages :
 - Création de compte
 - Connexion
 Une fois connecté:
+
 - Liste des parties en cours
 - Formulaire pour créer une partie
 Dans une partie:
+
 - Missions
 - Page pour proposer des missions
 - Tableau des scores

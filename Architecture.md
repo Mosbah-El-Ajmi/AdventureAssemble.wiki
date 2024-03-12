@@ -45,4 +45,5 @@ Dans cette base de donnée, il y aurait les utilisateurs qui pourraient être da
 
 ## 3.2 Apparence
 
+Page d'acceuil :
 ![Adventure Assemble – Chromium](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/assets/147056896/f5f9ea6d-32a8-4ede-b484-ced3cca1c63a)

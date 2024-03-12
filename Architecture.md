@@ -43,7 +43,20 @@ Dans cette base de donnée, il y aurait les utilisateurs qui pourraient être da
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
+Pages :
+- Accueil
+- Création de compte
+- Connexion
+Une fois connecté:
+- Liste des parties en cours
+- Formulaire pour créer une partie
+Dans une partie:
+- Missions
+- Page pour proposer des missions
+- Tableau des scores
+- Historique des missions
+
 ## 3.2 Apparence
 
-Page d'acceuil :
+Page d’accueil :
 ![Adventure Assemble – Chromium](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/assets/147056896/f5f9ea6d-32a8-4ede-b484-ced3cca1c63a)

@@ -7,7 +7,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 Jérôme Verkyndt | JeromeVerkyndt | [Validation des missions](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/issues/4) | [Lien US] 
 Harmanpreet SINGH | Harman2a | [Classement des joueurs] | [Lien US] 
 Louis Abraham | louis-ab | [Tableau des scores](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/issues/9) | [Lien US] 
-Mosbah El-Ajmi | Mosbah-El-Ajmi | [Proposer des missions] | [Lien US] 
+Mosbah El-Ajmi | Mosbah-El-Ajmi | [Proposer des missions](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/issues/42) | [Lien US] 
 
 
 ## Description du projet

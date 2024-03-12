@@ -1,4 +1,4 @@
-# Dev Web - Groupe [05] - Projet [Adventure Assemble]
+# Dev Web - Groupe [05] - Projet [GatherGame]
 
 ## Membres du groupe
 

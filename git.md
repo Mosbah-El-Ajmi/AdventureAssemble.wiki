@@ -5,3 +5,5 @@
 
 ```
 ## 1. Explication et justification du git workflow utilisé
+
+Pour l'instant une branche main. Les nouvelles fonctionnalités seront développées dans des branches dédiées.

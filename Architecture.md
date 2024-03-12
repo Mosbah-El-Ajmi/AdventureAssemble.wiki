@@ -35,14 +35,6 @@ Dans cette base de donnée, il y aurait les utilisateurs qui pourraient être da
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
-## 2.3 Autres diagrammes de fonctionnement et d'architecture (ou autres informations utiles)
-
-# 3. Frontend
-
-## 3.1 Organisation du code
-
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
-
 Pages :
 - Accueil
 - Création de compte
@@ -59,6 +51,15 @@ Dans une partie:
 - Page pour proposer des missions
 - Tableau des scores
 - Historique des missions
+
+## 2.3 Autres diagrammes de fonctionnement et d'architecture (ou autres informations utiles)
+
+# 3. Frontend
+
+## 3.1 Organisation du code
+
+[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+
 
 ## 3.2 Apparence
 

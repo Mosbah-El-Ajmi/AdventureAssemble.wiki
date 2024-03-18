@@ -28,7 +28,8 @@
 
 ***Le schéma de la db est un croquis, il peut encore changer.***
 
-<img width="582" alt="schema db" src="https://github.com/Mosbah-El-Ajmi/AdventureAssemble/assets/92804246/db22bacf-56dc-48ab-aa33-d580d67a4da7">
+![Untitled](https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/20d3707a-4f92-405a-9610-1e0f4d67b95c)
+
 
 Pour notre base de données, nous voudrions partir sur une base de données relationnelle.
 Dans cette base de donnée, il y aurait les utilisateurs qui pourraient être dans une ou plusieurs parties. Dans ces parties, il y aurait les joueurs avec la liste de leur mission à faire et à faire ainsi que leurs points totaux. Donc, chaque joueur de la partie serait relié à leur liste de missions, qui elle se compose des missions de base, des missions ajoutées par les joueurs et des missions d'évènement. Pour les missions personnalisées, on aurait le joueur à qui elle est destinée et aussi le joueur qui l'a créée. Pour toutes les missions, on aurait le mode de validation (photos ou autre) et les points qu'elle donne une fois validée.

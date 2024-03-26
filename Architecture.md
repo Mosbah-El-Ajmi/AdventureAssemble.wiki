@@ -28,11 +28,11 @@
 
 ***Le schéma de la db est un croquis, il peut encore changer.***
 
-<img width="906" alt="db" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/18027d22-9888-4ef2-8deb-8e189fc99d1a">
+<img width="892" alt="db" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/a2cc6ef6-f377-4765-8621-a3057f23b496">
 
 
 Pour notre base de données, nous voudrions partir sur une base de données relationnelle.
-Dans cette base de donnée, il y aurait les utilisateurs qui pourraient être dans une ou plusieurs parties. Dans ces parties, il y aurait les joueurs avec la liste de leur mission à faire et déja réalisé ainsi que leurs points totaux. Donc, chaque joueur de la partie serait relié à leur liste de missions, qui elle se compose des missions de base, des missions ajoutées par les joueurs et des missions d'évènement. Pour les missions personnalisées, on aurait le joueur à qui elle est destinée et aussi le joueur qui l'a créée. Pour toutes les missions, on aurait le mode de validation (photos ou autre) et les points qu'elle donne une fois validée.
+Dans cette base de donnée, il y a une table avec les utilisateurs  qui contient les données personnelles de leurs comptes et une autre table avec les parties. Ces deux tables sont liées à une table joueur, car chaque joueur est lié à une partie et un utilisateur. chaque fois qu'une personne veut jouer à une partie, il doit créer un personnage puisque c'est à ce personnage que les points du joueur dans la partie sont liés. Ces joueurs sont liés à la table MissionActive où il y a toutes les missions à réaliser et déjà réalisée, l'état d'avancement des missions est lié à une table Status avec tous les états possible pour les missions. Cette table de MissionActive est lié à une autre table de Mission où il y aurait toutes les missions du jeu que ce soit les missions de base ou les missions créées par les joueurs. On y retrouve leur nom, leur description ainsi que leur nombre de points quel rapporté.
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 

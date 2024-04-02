@@ -17,6 +17,8 @@
 
 L'API renvoie toujours les résultats en format JSON.
 
+Si une erreur survient les méthodes renvoie un code d'erreur 500.
+
 ## 2. Documentation de l'API
 
 * getAllJoueurs : renvoie un tableau avec des informations sur les joueurs : Pour chaque joueur, {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}.

@@ -15,7 +15,24 @@
 ```
 ## 1. Choix de conception pour l'API
 
+L'API renvoie toujours les résultats en format JSON.
+
 ## 2. Documentation de l'API
-_Lien vers la doc, ou directement la documentation_
+
+* getAllJoueurs : renvoie un tableau avec des informations sur les joueurs : Pour chaque joueur, {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}.
+
+* getJoueursById : 1 paramètre : 'id'. Renvoie le joueur qui a l'ID donnée, formaté comme pour getAllJoueurs.
+
+* getJoueursByIdUtilisateur : 1 paramètre : 'id'. Même chose que getJoueursById mais sélectionne le joueur dont l'id utilisateur vaut 'id'.
+
+* getJoueursByIdPartie : 1 paramètre: 'id'. Même chose mais on sélectionne les joueurs qui sont dans une partie qui vaut 'id'.
+
+* getAllMissions : renvoie un tableau avec des informations sur les missions : pour chaque missions, {id_mission, nom_mission, description_mission}.
+
+* getAllMissionsActives : renvoie un tableau avec des informations sur les missions actives dans la partie : pour chaque mission active, {id_mission_active, id_joueur, id_mission, date_debut, date_fin, id_status}.
+
+* getMissionsActivesByJoueur : 1 paramètre : 'id'. Même chose mais on ne revoie que les mission du joueur qui a cette id (id_joueur).
+
+* getMissionsActivesByStatus : 1 paramètre : 'id'. Cette fois ci on sélectionne les missions actives qui ont le statut indiqué dan le paramètre 'id'.
 
 ## 3. Outils utilisés pour développer et tester l'API 

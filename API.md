@@ -38,3 +38,14 @@ Si une erreur survient les méthodes renvoie un code d'erreur 500.
 * getMissionsActivesByStatus : 1 paramètre : 'id'. Cette fois ci on sélectionne les missions actives qui ont le statut indiqué dan le paramètre 'id'.
 
 ## 3. Outils utilisés pour développer et tester l'API 
+
+Pour tester nos API nous avons utilisé l'outil Postman car, l'offre de nombreux avantages, notamment la possibilité de collaborer efficacement sur un projet API. La fonctionnalité de collaboration permet à plusieurs développeurs de travailler ensemble sur une même API, ce qui favorise une création, une itération et un test plus rapides et plus efficaces. De plus Postman est gratuit et avec ses fonctionnalités avancées et sa facilité d'utilisation, il offre une solution bénéfique pour nos besoins sans nécessiter de frais supplémentaires.
+
+### Voici quelques exemples de tests
+
+Test 'get' pour les missiosns:
+<img width="1281" alt="get" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/08881dab-7627-4292-a697-d3f0d3e8c8a3">
+
+Test 'post' pour les missiosns:
+<img width="1282" alt="post" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/71f96cb8-41c2-46a1-8f05-1b098125bd4b">
+

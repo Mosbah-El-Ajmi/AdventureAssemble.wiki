@@ -21,6 +21,20 @@ Si une erreur survient les méthodes renvoie un code d'erreur 500.
 
 ## 2. Documentation de l'API
 
+
+ API | Parametre | Description | Réponse | Erreur 
+ ----- | ------------- | ---------- | -------------- |------
+ Get /joueurs | aucun | Récupère la liste de l'ensemble des joueurs dans la DB | Json: [ {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}, {...} ] |  ...    |
+Get /joueurs/id/:id | id: id du joueur | Récupère un joueur avec son id dans la DB | Json: {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points} |  ...    |
+Get /joueurs/utilisateur/:id | id: id de l'utilisateur | Récupère la liste de l'ensemble des joueurs d'un même utilisateurs dans la DB | Json: [ {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}, {...} ] |  ...    |
+Get /joueurs/partie/:id | id: id de la partie | Récupère la liste de l'ensemble des joueurs d'une même partie dans la DB | Json: [ {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}, {...} ] |  ...    |
+----- | ------------- | ---------- | -------------- |------
+Get /missions| aucun | Récupère la liste de l'ensemble des missions dans la DB | Json: [ {id_mission, nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points}, {...} ] |  ...    |
+Post /missions| aucun | Récupère la liste de l'ensemble des missions dans la DB | Json: [ {id_mission, nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points}, {...} ] |  ...    |
+
+
+
+
 * getAllJoueurs : renvoie un tableau avec des informations sur les joueurs : Pour chaque joueur, {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}.
 
 * getJoueursById : 1 paramètre : 'id'. Renvoie le joueur qui a l'ID donnée, formaté comme pour getAllJoueurs.

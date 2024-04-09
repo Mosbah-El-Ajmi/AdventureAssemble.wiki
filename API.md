@@ -30,7 +30,7 @@ Get /joueurs/utilisateur/:id | id: id de l'utilisateur | Récupère la liste de 
 Get /joueurs/partie/:id | id: id de la partie | Récupère la liste de l'ensemble des joueurs d'une même partie dans la DB | Json: [ {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}, {...} ] |  ...    |
 ----- | ------------- | ---------- | -------------- |------
 Get /missions| aucun | Récupère la liste de l'ensemble des missions dans la DB | Json: [ {id_mission, nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points}, {...} ] |  ...    |
-Post /missions| aucun | Récupère la liste de l'ensemble des missions dans la DB | Json: [ {id_mission, nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points}, {...} ] |  ...    |
+Post /missions| nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points | Ajoute une missions a la table des 'Missions' dans la DB | Ajoute une mission avec ces paramètres à déterminer: {nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points} |  ...    |
 
 
 

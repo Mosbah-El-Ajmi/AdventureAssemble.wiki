@@ -35,26 +35,15 @@ Post /missions| nom_mission, description_mission, public, auteur_id, destinatair
 Get /missions_active| aucun | Récupère la liste de l'ensemble des missions active dans la DB | Json: [ {id_mission_active, id_joueur, id_mission, date_debut, date_fin, id_status}, {...} ] |  ...    |
 Get /missions_active/joueur/:id| id: id du joueur | Récupère la liste de l'ensemble des missions active d'un joueur dans la DB | Json: [ {id_mission_active, id_joueur, id_mission, date_debut, date_fin, id_status}, {...} ] |  ...    |
 Get /missions_active/status/:id| id: id du status | Récupère la liste de l'ensemble des missions active avec un certain status (ex: active, en cours,...) dans la DB | Json: [ {id_mission_active, id_joueur, id_mission, date_debut, date_fin, id_status}, {...} ] |  ...    |
+----- | ------------- | ---------- | -------------- |------
+Get /utilisateurs| aucun | Récupère la liste de l'ensemble des utilisateurs dans la DB | Json: [ {id_compte, nom, prenom, mail, mot_de_passe}, {...} ] |  ...    |
+Post /utilisateurs| nom, prenom, mail, mot_de_passe | Ajoute un utilisateur a la table des 'Utilisateur' dans la DB | Ajoute un utilisateur avec ses information : {id_compte, nom, prenom, mail, mot_de_passe} |  ...    |
 
 
 
 
 
-* getAllJoueurs : renvoie un tableau avec des informations sur les joueurs : Pour chaque joueur, {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}.
 
-* getJoueursById : 1 paramètre : 'id'. Renvoie le joueur qui a l'ID donnée, formaté comme pour getAllJoueurs.
-
-* getJoueursByIdUtilisateur : 1 paramètre : 'id'. Même chose que getJoueursById mais sélectionne le joueur dont l'id utilisateur vaut 'id'.
-
-* getJoueursByIdPartie : 1 paramètre: 'id'. Même chose mais on sélectionne les joueurs qui sont dans une partie qui vaut 'id'.
-
-* getAllMissions : renvoie un tableau avec des informations sur les missions : pour chaque missions, {id_mission, nom_mission, description_mission}.
-
-* getAllMissionsActives : renvoie un tableau avec des informations sur les missions actives dans la partie : pour chaque mission active, {id_mission_active, id_joueur, id_mission, date_debut, date_fin, id_status}.
-
-* getMissionsActivesByJoueur : 1 paramètre : 'id'. Même chose mais on ne revoie que les mission du joueur qui a cette id (id_joueur).
-
-* getMissionsActivesByStatus : 1 paramètre : 'id'. Cette fois ci on sélectionne les missions actives qui ont le statut indiqué dan le paramètre 'id'.
 
 ## 3. Outils utilisés pour développer et tester l'API 
 

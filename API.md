@@ -22,22 +22,22 @@ Si une erreur survient les méthodes renvoie un code d'erreur 500.
 ## 2. Documentation de l'API
 
 
- API | Parametre | Description | Réponse | Erreur 
- ----- | ------------- | ---------- | -------------- |------
- Get /joueurs | aucun | Récupère la liste de l'ensemble des joueurs dans la DB | Json: [ {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}, {...} ] |  ...    |
-Get /joueurs/id/:id | id: id du joueur | Récupère un joueur avec son id dans la DB | Json: {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points} |  ...    |
-Get /joueurs/utilisateur/:id | id: id de l'utilisateur | Récupère la liste de l'ensemble des joueurs d'un même utilisateurs dans la DB | Json: [ {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}, {...} ] |  ...    |
-Get /joueurs/partie/:id | id: id de la partie | Récupère la liste de l'ensemble des joueurs d'une même partie dans la DB | Json: [ {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}, {...} ] |  ...    |
------ | ------------- | ---------- | -------------- |------
-Get /missions| aucun | Récupère la liste de l'ensemble des missions dans la DB | Json: [ {id_mission, nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points}, {...} ] |  ...    |
-Post /missions| nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points | Ajoute une missions a la table des 'Missions' dans la DB | Ajoute une mission avec ces paramètres à déterminer: {nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points} |  ...    |
------ | ------------- | ---------- | -------------- |------
-Get /missions_active| aucun | Récupère la liste de l'ensemble des missions active dans la DB | Json: [ {id_mission_active, id_joueur, id_mission, date_debut, date_fin, id_status}, {...} ] |  ...    |
-Get /missions_active/joueur/:id| id: id du joueur | Récupère la liste de l'ensemble des missions active d'un joueur dans la DB | Json: [ {id_mission_active, id_joueur, id_mission, date_debut, date_fin, id_status}, {...} ] |  ...    |
-Get /missions_active/status/:id| id: id du status | Récupère la liste de l'ensemble des missions active avec un certain status (ex: active, en cours,...) dans la DB | Json: [ {id_mission_active, id_joueur, id_mission, date_debut, date_fin, id_status}, {...} ] |  ...    |
------ | ------------- | ---------- | -------------- |------
-Get /utilisateurs| aucun | Récupère la liste de l'ensemble des utilisateurs dans la DB | Json: [ {id_compte, nom, prenom, mail, mot_de_passe}, {...} ] |  ...    |
-Post /utilisateurs| nom, prenom, mail, mot_de_passe | Ajoute un utilisateur a la table des 'Utilisateur' dans la DB | Ajoute un utilisateur avec ses information : {id_compte, nom, prenom, mail, mot_de_passe} |  ...    |
+ API | Parametre | Description | Réponse 
+ ----- | ------------- | ---------- | -------------- 
+ Get /joueurs | aucun | Récupère la liste de l'ensemble des joueurs dans la DB | Json: [ {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}, {...} ] |
+Get /joueurs/id/:id | id: id du joueur | Récupère un joueur avec son id dans la DB | Json: {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points} |
+Get /joueurs/utilisateur/:id | id: id de l'utilisateur | Récupère la liste de l'ensemble des joueurs d'un même utilisateurs dans la DB | Json: [ {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}, {...} ] | 
+Get /joueurs/partie/:id | id: id de la partie | Récupère la liste de l'ensemble des joueurs d'une même partie dans la DB | Json: [ {id_joueur, id_utilisateur, id_partie, pseudo, nombre_points}, {...} ] | 
+----- | ------------- | ---------- | -------------- 
+Get /missions| aucun | Récupère la liste de l'ensemble des missions dans la DB | Json: [ {id_mission, nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points}, {...} ] |  
+Post /missions| nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points | Ajoute une missions a la table des 'Missions' dans la DB | Ajoute une mission avec ces paramètres à déterminer: {nom_mission, description_mission, public, auteur_id, destinataire_id, partie_id, points} | 
+----- | ------------- | ---------- | -------------- 
+Get /missions_active| aucun | Récupère la liste de l'ensemble des missions active dans la DB | Json: [ {id_mission_active, id_joueur, id_mission, date_debut, date_fin, id_status}, {...} ] |
+Get /missions_active/joueur/:id| id: id du joueur | Récupère la liste de l'ensemble des missions active d'un joueur dans la DB | Json: [ {id_mission_active, id_joueur, id_mission, date_debut, date_fin, id_status}, {...} ] |
+Get /missions_active/status/:id| id: id du status | Récupère la liste de l'ensemble des missions active avec un certain status (ex: active, en cours,...) dans la DB | Json: [ {id_mission_active, id_joueur, id_mission, date_debut, date_fin, id_status}, {...} ] |
+----- | ------------- | ---------- | -------------- 
+Get /utilisateurs| aucun | Récupère la liste de l'ensemble des utilisateurs dans la DB | Json: [ {id_compte, nom, prenom, mail, mot_de_passe}, {...} ] |
+Post /utilisateurs| nom, prenom, mail, mot_de_passe | Ajoute un utilisateur a la table des 'Utilisateur' dans la DB | Ajoute un utilisateur avec ses information : {id_compte, nom, prenom, mail, mot_de_passe} | 
 
 
 

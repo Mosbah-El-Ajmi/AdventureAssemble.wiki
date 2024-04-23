@@ -63,8 +63,16 @@ Dans une partie:
 
 ## 3.1 Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+<img width="587" alt="front" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/661d0101-5bf1-4286-b877-5b62a844a8ef">
 
+Pour notre Front, le code est organisé dans plusieurs dossiers. 
+Le dossier public contient les fichiers publics comme des images et logos utilisés pour l'URL du navigateur.
+Dans le dossier src ou retrouve le code du front.
+* Avec dans 'components' le code j de chaque page du site.
+* Dans 'css' le code CSS de différentes pages.
+* Dans 'font' les polices d'écriture utilisées sur tout le site.
+* Dans 'images' on retrouve toutes les images utilisées pour les pages du site.
+Et puis, on a les fichiers app js et CSS
 
 ## 3.2 Apparence
 

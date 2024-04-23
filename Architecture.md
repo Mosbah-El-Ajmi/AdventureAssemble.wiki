@@ -12,7 +12,11 @@
 
 ## 1.1 Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+<img width="585" alt="back" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/6675bead-1d77-471e-a23a-c89142d968be">
+
+Pour notre back, le code est organisé dans plusieurs dossiers. 
+* Le dossier contrôlé contient les différentes requêtes SQL des API. 
+* Le dossier route contient les routes de chaque requête SQL qu'il y a dans les dossiers contrôlés.
 
 ## 1.2 Diagramme de classes UML
 

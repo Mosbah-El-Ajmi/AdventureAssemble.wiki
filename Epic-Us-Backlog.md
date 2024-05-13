@@ -110,6 +110,14 @@ Cette EPIC concerne la création d'une partie du jeu. Elle se fait en plusieurs 
 # 3. User Stories
 
 Pour nos US, nous les définissons dans une issue, puis nous les mettons dans les backlog pour nous organiser et voir le travail fait et à faire ainsi que les us à faire en priorité.
+
 Voilà le lien de la page des backlog : https://github.com/users/Mosbah-El-Ajmi/projects/2
+
 Chaque US est défini [ici](https://github.com/Mosbah-El-Ajmi/GatherGame/issues) dans les issues.
+
 Voilà nos US preso avec leurs liens où elles sont définies
+
+* Jérôme Verkyndt: [Validation des missions](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/issues/4)
+* Harmanpreet SINGH: [Dashboard](https://github.com/Mosbah-El-Ajmi/GatherGame/issues/41)
+* Louis Abraham: [Tableau des scores](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/issues/9)
+* Mosbah El-Ajmi: [Proposer des missions](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/issues/42)

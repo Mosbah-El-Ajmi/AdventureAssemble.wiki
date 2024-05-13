@@ -78,7 +78,7 @@ Le développement de ce projet offre plusieurs avantages significatifs et une va
 
 ## 2.6. Alternatives existantes
  
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
+A notre connaissance et après avoir fait quelque recherche, il n'existe pas vraiment d'application similaire
 
 ## 2.7. Objectifs long terme de ce projet 
 

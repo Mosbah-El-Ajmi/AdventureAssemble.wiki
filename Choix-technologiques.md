@@ -23,9 +23,10 @@
 
 # 2. Backend : base de données
 
-**base de données relationnel en sql (technologie pas encore trouvé)**
+Pour notre base de données, nous avons pris une db relationnel en sql avec MySQL.
 
 ## 2.1 Justification du choix 
+Pour notre base de données nous avons opté pour une base de données relationnelle avec MySQL. Nous avons choisi MySQL pour sa structure relationnelle pour pouvoir gérer les liens entre les missions les utilisateurs et les parties. Ce qui nous permet de réaliser des requêtes plus complexe qui impliquent plusieurs tables de la db et MySQL est parfait pour ça. Aussi , il y a une grande communauté derrière ce qui est pratique en cas de problème pour la documentation. Et pour finir MySQL est gratuit et est donc très intéressant pour notre projet. MySQL est donc complet et fiable, donc parfait pour notre site web.
 
 # 3. Frontend
 

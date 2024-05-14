@@ -11,7 +11,8 @@
 
 ## 1. Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Pour le déploiement de notre site web GatherGame nous avons choisi d'utiliser AWS pour plusieurs raisons.
+Premièrement, en plus d'offrir une grande gamme de services avec des possibilités vraiment poussées pour les professionnels, il offre aussi des possibilités de déploiement simplifier ce qui est intéressant pour un premier site web et nous permettra d'améliorer nos réglages et les performances de notre site  de déploiement dans le futur sans devoir changer d'hébergeur. De fait qu'AWS soit vraiment complet il nous offre des fonctionnalités de sécurité. Aussi AWS est gratuit pendant un an, ce qui est intéressant pour nous, comme nous ne savons pas encore l'évolution du projet après ce cours, mais s'il doit persister dans le temps, AWS est parfait pour le faire évoluer dans le futur de manière professionnelle.
 
 ## 2. Choix du serveur d'hébergement
 

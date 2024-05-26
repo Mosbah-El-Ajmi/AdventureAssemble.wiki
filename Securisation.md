@@ -14,10 +14,10 @@ Les tokens sont valides pendant une heure.
 
 Seul un hash des mots de passe est stocké dans la base de donnée. L'algorithme utilisé est sha512.
 
-![aaazz](https://github.com/Mosbah-El-Ajmi/GatherGame/assets/147056896/92ecfb72-28f2-41ad-a723-1d6b4adc155e)
+![aazz](https://github.com/Mosbah-El-Ajmi/GatherGame/assets/147056896/2d61db57-086b-46aa-99cb-51804731bb6f)
 
 On ajoute aussi un salt au mot de passe pour protéger des attaques par dictionnaire. On applique la même fonction lors de la création du mot de passe et pour comparer celui entré par l'utilisateur à la base de donnée.
 
 Exemple, dans la base de donnée :
 
-![aazz](https://github.com/Mosbah-El-Ajmi/GatherGame/assets/147056896/2d61db57-086b-46aa-99cb-51804731bb6f)
+![aaazz](https://github.com/Mosbah-El-Ajmi/GatherGame/assets/147056896/92ecfb72-28f2-41ad-a723-1d6b4adc155e)

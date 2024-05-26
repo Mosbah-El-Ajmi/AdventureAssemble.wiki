@@ -11,3 +11,7 @@ Les routes de l'API demandent toutes un token d'authentification, sauf celle pou
 Les tokens sont valides pendant une heure.
 
 # Hash des mots de passe
+
+Seul un hash des mots de passe est stocké dans la base de donnée. L'algorithme utilisé est sha512. On ajoute aussi un salt au mot de passe pour protéger des attaques par dictionnaire.
+
+![aazz](https://github.com/Mosbah-El-Ajmi/GatherGame/assets/147056896/2d61db57-086b-46aa-99cb-51804731bb6f)

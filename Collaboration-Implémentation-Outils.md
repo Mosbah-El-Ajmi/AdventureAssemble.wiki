@@ -119,4 +119,33 @@ Pour le développement de notre projet, nous avons utilisé une variété d'outi
 
 # 4. Qualité du code
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+
+### Qualité du Code dans l'Ensemble du Projet
+
+#### Points Positifs
+
+1. **Utilisation de Hooks React** :
+   - Nous utilisons des hooks React comme `useState` pour gérer l'état local, ce qui permet une meilleure modularité et maintenabilité du code.
+
+2. **Gestion des États Locaux** :
+   - La gestion des états avec `useState` est bien encapsulée, facilitant ainsi la lecture et la maintenance du code.
+
+3. **Communication avec l'API** :
+   - Nous utilisons `fetch` pour les requêtes API, ce qui est une méthode standard et efficace pour les opérations asynchrones dans les applications web.
+
+4. **Gestion des Erreurs** :
+   - Nous avons implémenté une gestion des erreurs appropriée en utilisant des états locaux pour afficher des messages d'erreur, améliorant ainsi l'expérience utilisateur.
+
+5. **Utilisation d'ESLint** :
+   - Nous utilisons ESLint pour assurer la qualité et la cohérence du code. ESLint nous aide à identifier et corriger les erreurs de syntaxe et de style, ce qui améliore la lisibilité et maintenabilité du code. Voici un extrait de notre fichier `package.json` montrant la configuration d'ESLint :
+
+   ```json
+   {
+     "eslintConfig": {
+       "extends": [
+         "react-app",
+         "react-app/jest"
+       ]
+     }
+   }
+   ```

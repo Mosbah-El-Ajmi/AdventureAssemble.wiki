@@ -44,30 +44,77 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 # 1. Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
++ **Planification des Échanges et Rencontres** :
+  - Nous organisons des réunions hebdomadaires chaque samedi après-midi pour planifier la semaine à venir et chaque vendredi après-midi pour faire le point sur les tâches accomplies. 
+  - Des réunions sont également tenues si nécessaire pour discuter des problèmes urgents ou des décisions importantes.
+
++ **Déroulement et Timing des Réunions** :
+  - Les réunions commencent par un tour de table où chacun partage l'état d'avancement de ses tâches.
+  - Nous définissons ensuite les priorités pour la semaine suivante et assignons les tâches en conséquence.
+  - Chaque réunion dure en moyenne 1 heure.
+
++ **Ambiance du Groupe** :
+  - Nous veillons à ce que l'ambiance soit positive et collaborative. 
+  - Chacun a l'occasion de s'exprimer et de s'investir pleinement dans les discussions et les décisions.
 
 # 2. Ambiance dans le groupe
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+* Nous veillons à ce que l'ambiance soit positive et collaborative. Chacun a l'occasion de s'exprimer et de s'investir pleinement dans les discussions et les décisions.
+* Problèmes Rencontrés : Parfois, nous avons rencontré des difficultés à coordonner les horaires de réunion en raison des emplois du temps chargés des membres.
+* Solutions :  Nous avons instauré une règle de communication ouverte où chacun peut signaler s'il a besoin d'aide ou si une tâche est trop lourde. Ainsi, nous pouvons redistribuer les tâches plus équitablement.
 
 # 3. Outils utilisés
 
 
 ## 3.1 Gestionnaire de tâches
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+### 3.1 Gestionnaire de Tâches
+
+Pour la gestion de nos tâches, nous avons utilisé GitHub Projects. Cet outil nous a permis de suivre efficacement l'avancement de notre projet grâce à un tableau Kanban bien structuré. Voici comment nous avons organisé notre gestionnaire de tâches :
+
++ **Colonnes Utilisées** :
+  - **Backlog** : Cette colonne contient toutes les tâches qui n'ont pas encore été commencées. Elles sont listées ici avec des estimations de leur complexité ou du temps nécessaire pour les réaliser.
+  - **Ready** : Les tâches qui sont prêtes à être prises en charge sont déplacées dans cette colonne. Cela signifie que toutes les dépendances sont résolues et que la tâche peut être commencée immédiatement.
+  - **In Progress** : Les tâches en cours de réalisation se trouvent dans cette colonne. Cela permet de voir rapidement sur quoi chaque membre du groupe travaille actuellement.
+  - **In Review** : Une fois qu'une tâche est terminée, elle est déplacée dans cette colonne pour être revue par d'autres membres de l'équipe. Cette étape est cruciale pour la validation et la qualité du travail avant la mise en production.
+  - **Done** : Les tâches qui ont été terminées et validées sont déplacées dans cette colonne. Cela inclut les tâches passées par la revue et prêtes pour le déploiement ou déjà en production.
+  - **Archive** : Les tâches terminées et qui n'ont plus besoin d'être affichées dans le tableau courant sont déplacées ici. Cela aide à garder le tableau propre et à se concentrer sur les tâches actuelles.
+
++ **Assignation des Tâches** :
+  - Chaque membre de l'équipe s'assigne lui-même ses tâches selon ses compétences et ses disponibilités. Les initiales des membres sont ajoutées sur les cartes pour indiquer qui travaille sur quoi.
+  - Les tâches sont placées dans les colonnes appropriées au fur et à mesure de leur avancement. Cela assure une visibilité claire sur l'état du projet et sur les contributions de chaque membre.
+
++ **Suivi des Progrès** :
+  - Nous organisons des réunions régulières pour réévaluer les priorités et ajuster les tâches en conséquence. Chaque réunion commence par un tour d'horizon des tâches en cours et une révision des nouvelles tâches à ajouter au backlog.
+  - Le gestionnaire de tâches est mis à jour en temps réel, ce qui nous permet de réagir rapidement aux changements et de garder le projet sur la bonne voie.
 
 ## 3.2 Gestionnaire de temps
-
+- Nous n'utilisons pas de gestionnaire de temps
 ## 3.3 Outils de communication et de partage
-
+- Nous utilisons Discord pour la communication instantanée et les échanges rapides.
 ## 3.4 Outils de développement
+### Outils de Développement
 
-_[IDE, extensions, test, etc...]_
+Pour le développement de notre projet, nous avons utilisé une variété d'outils pour assurer une collaboration efficace, un code de qualité et une gestion de projet fluide. Voici les principaux outils que nous avons utilisés :
 
-## 3.5 Autres outils
++ **GitHub** :
+  - **GitHub Repositories** : Pour le contrôle de version de notre code source, nous avons utilisé des repositories GitHub, ce qui nous a permis de collaborer efficacement en gérant les versions et les branches de notre code.
+  - **GitHub Projects** : Pour la gestion de tâches et le suivi de notre workflow, comme expliqué dans la section sur le gestionnaire de tâches.
+  - **Pull Requests** : Pour la revue de code, chaque modification importante du code a été soumise via des pull requests. Cela nous a permis de discuter des changements, de faire des revues de code et de s'assurer que le code respecte les standards définis avant de l'intégrer dans la branche principale.
 
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
++ **Node.js et npm** :
+  - **Node.js** : Utilisé comme environnement d'exécution pour notre code JavaScript côté serveur.
+  - **npm** : Le gestionnaire de paquets npm nous a permis d'installer, mettre à jour et gérer les dépendances de notre projet.
+
++ **Docker** :
+  - **Conteneurisation** : Pour assurer la cohérence des environnements de développement et de production, nous avons utilisé Docker pour conteneuriser nos applications. Cela a facilité le déploiement et la gestion des différentes versions de notre application.
+
++ **Postman** :
+  - **Tests d'API** : Postman a été utilisé pour tester les API que nous avons développées, en nous permettant de vérifier rapidement les réponses des endpoints et de s'assurer qu'ils fonctionnaient comme prévu.
+
++ **Google Drive** :
+  - **Partage de Fichiers** : Utilisé pour stocker et partager des documents de projet, des notes de réunion et d'autres fichiers importants.
+
 
 
 # 4. Qualité du code

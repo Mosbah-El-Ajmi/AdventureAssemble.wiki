@@ -83,6 +83,7 @@ Pour la gestion de nos tâches, nous avons utilisé GitHub Projects. Cet outil n
 + **Assignation des Tâches** :
   - Chaque membre de l'équipe s'assigne lui-même ses tâches selon ses compétences et ses disponibilités. Les initiales des membres sont ajoutées sur les cartes pour indiquer qui travaille sur quoi.
   - Les tâches sont placées dans les colonnes appropriées au fur et à mesure de leur avancement. Cela assure une visibilité claire sur l'état du projet et sur les contributions de chaque membre.
+  - Nous attribuons une estimation de la taille pour chaque tâche dès qu'elle est placée dans la section "Ready" du gestionnaire de tâches.
 
 + **Suivi des Progrès** :
   - Nous organisons des réunions régulières pour réévaluer les priorités et ajuster les tâches en conséquence. Chaque réunion commence par un tour d'horizon des tâches en cours et une révision des nouvelles tâches à ajouter au backlog.

@@ -3,11 +3,42 @@ _[La vidéo doit être déposée dans votre canal d'équipe Teams]_
 
 # 1. Bilan de la web app réalisée
 
-_[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
+### Bilan du Projet
 
-_[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
+#### Objectifs et Satisfaction du Client
 
-_[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
+**Objectif Satisfaisant :**
+Nous avons atteint un objectif satisfaisant dans le cadre de ce projet. Toutes les fonctionnalités principales prévues ont été correctement implémentées, et l'application fonctionne comme attendu. Les phases de développement ont été menées avec soin, et nous avons respecté les délais et les exigences fixées par le client.
+
+**Phases de Développement :**
+1. **Conception** : 
+   - Nous avons commencé par élaborer une maquette détaillée de l'application sur Figma. Cela nous a permis de visualiser l'interface utilisateur et de définir clairement les différentes interactions et flux de travail.
+   - Une architecture claire et bien définie a été mise en place en utilisant MySQL pour la base de données, Node.js pour le backend et React pour le frontend.
+
+2. **Développement** : 
+   - Le développement de chaque fonctionnalité a été réalisé en respectant les bonnes pratiques de codage.
+   - L'API backend a été développée avec Node.js, assurant la gestion des données et des requêtes via MySQL.
+   - Le frontend a été construit avec React, en utilisant des composants réutilisables et des hooks personnalisés pour gérer les états et les effets secondaires.
+
+3. **Tests** : 
+   - Des tests unitaires et d'intégration ont été effectués pour garantir la stabilité et la fiabilité de l'application. Nous avons utilisé Jest et React Testing Library pour réaliser ces tests.
+
+4. **Déploiement** : 
+   - L'application a été déployée avec succès sur AWS (Amazon Web Services), ce qui assure une haute disponibilité et une scalabilité optimale.
+   - Nous avons mis en place un pipeline de déploiement continu pour faciliter les mises à jour futures et garantir que les nouvelles fonctionnalités soient intégrées sans interruption de service.
+
+**Satisfaction du Client :**
+Le client est satisfait du résultat final. Les retours ont été positifs, notamment en ce qui concerne l'interface utilisateur intuitive et la robustesse des fonctionnalités.
+
+**Satisfaction Personnelle :**
+Nous sommes également satisfaits du travail accompli. Le projet a permis de renforcer nos compétences techniques et notre capacité à travailler efficacement en équipe.
+
+**Issues Identifiées :**
+Les "issues" suivantes ont été créées dans notre repository GitHub pour suivre les éléments défectueux :
+1. **Problème d'affichage sur les petits écrans** : Ajuster le CSS pour une meilleure compatibilité mobile.
+2. **Optimisation des requêtes API** : Réduire les temps de réponse en optimisant les requêtes.
+
+Ces changements ont été motivés par la nécessité de rendre le code plus structuré et facile à maintenir, tout en s'assurant qu'il soit évolutif pour de futures fonctionnalités.
 
 # 2. Points forts du projet
 

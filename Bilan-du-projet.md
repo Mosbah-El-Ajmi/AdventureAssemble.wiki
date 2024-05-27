@@ -44,6 +44,10 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Global 
 
+Travailler sur ce projet en groupe a été une expérience enrichissante. Chacun d'entre nous a pu apprendre de nouvelles compétences et renforcer celles déjà acquises. L'utilisation de technologies comme MySQL, Node.js, et React a été particulièrement formatrice. De plus, nous avons pu approfondir nos connaissances sur les déploiements d'applications sur AWS.
+
+En résumé, nous sommes satisfaits de ce que nous avons accompli ensemble. Ce projet a renforcé nos compétences techniques et notre capacité à travailler en équipe de manière efficace.
+
 ## Mosbah El-Ajmi
 
 Ce projet m'a permis d'apprendre beaucoup de nouvelles choses, notamment l'utilisation de technologies comme MySQL, Node.js et React. La collaboration avec l'équipe a été super, chacun a pu s'exprimer et contribuer efficacement. Je suis vraiment satisfait de ce que nous avons accompli ensemble.
@@ -56,7 +60,11 @@ Ce projet m'a permis d'apprendre beaucoup de nouvelles choses, notamment l'utili
 
 # 3. Bilan de la Collaboration
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+La collaboration au sein de notre équipe a été bonne. Nous avons maintenu une ambiance positive et chacun a eu l'occasion de s'exprimer et de contribuer. Malgré quelques défis, comme la coordination des horaires de réunion, nous avons su les surmonter grâce à une communication ouverte et à une bonne répartition des tâches.
+
+Problèmes : Parfois, nous avons rencontré des difficultés à coordonner les horaires de réunion en raison des emplois du temps chargés des membres.
+Solutions : Nous avons instauré une règle de communication ouverte où chacun peut signaler s'il a besoin d'aide ou si une tâche est trop lourde. Ainsi, nous pouvons redistribuer les tâches plus équitablement.
+
 
 ## Bilan de l'organisation du groupe
 

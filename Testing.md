@@ -53,13 +53,51 @@ INDIVIDUEL
 
 # 4. Tests individuels (a priori pour US personnelles)
 
-## 4.1 Etudiant 1
+## 4.1 Mosbah El-Ajmi
 
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
+### Bilan Personnel de la Réalisation des Tests
 
-_[Lien vers le code de test produit par l'étudiant]_
+Pour la réalisation des tests du composant `CreerMissionPage`, j'ai procédé à plusieurs vérifications afin de m'assurer que toutes les fonctionnalités essentielles de ce composant sont correctement implémentées et fonctionnelles. Voici un bilan personnel détaillé :
 
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+1. **Objectifs des Tests** :
+   - Vérifier le rendu correct du composant.
+   - S'assurer que l'interface utilisateur réagit correctement aux interactions de l'utilisateur.
+   - Valider le bon fonctionnement de la création de mission, incluant les notifications de succès et de gestion des erreurs.
+
+2. **Ce que j'ai testé** :
+   - **Rendu Initial** : J'ai vérifié que tous les éléments de l'interface (titres, champs de saisie, boutons) s'affichent correctement lors du premier rendu du composant.
+   - **Interaction Utilisateur** : J'ai testé l'ouverture et la fermeture du modal de création de mission, ainsi que la soumission du formulaire.
+   - **Soumission de Formulaire** : J'ai simulé la soumission du formulaire avec des valeurs correctes pour vérifier l'affichage de la notification de succès.
+   - **Gestion des Erreurs** : J'ai testé la gestion des erreurs en simulant une défaillance du réseau ou du serveur lors de la soumission de la mission.
+
+3. **Lien vers le Code de Test** :
+   - Le code de test est inclus ci-dessus et peut être trouvé dans le fichier `CreerMissionPage.test.js` de notre projet.
+
+4. **Nombre de Tests Réalisés et Philosophie des Tests** :
+   - **Tests Réalisés** : Trois tests principaux ont été réalisés.
+     - Rendu correct du composant.
+     - Affichage de la notification de succès après la création de la mission.
+     - Gestion des erreurs lors de la création de la mission.
+   - **Tableaux de Valeurs Input/Output** :
+     - Pour le premier test, aucune valeur d'entrée spécifique n'est nécessaire puisque nous vérifions simplement le rendu initial.
+     - Pour le deuxième test, les valeurs suivantes ont été utilisées :
+       | Champ             | Valeur                |
+       |-------------------|-----------------------|
+       | Nom de la mission | "Test Mission"        |
+       | Instructions      | "Test Instructions"   |
+       | Points            | "200"                 |
+       | Difficulté        | "2"                   |
+     - Pour le troisième test, les mêmes valeurs que pour le deuxième test ont été utilisées, mais avec une simulation de rejet de la requête fetch pour tester la gestion des erreurs.
+
+[Lien vers le fichier CreerMissionPage.test.js](https://github.com/Mosbah-El-Ajmi/GatherGame/blob/main/frontend/src/test/CreerMissionPage.test.js)
+
+### Conclusion
+
+Les tests réalisés pour le composant `CreerMissionPage` couvrent les aspects fondamentaux de son fonctionnement, en s'assurant que :
+- Le rendu initial du composant est correct.
+- L'utilisateur peut interagir avec l'interface et soumettre une mission avec succès.
+- Les erreurs potentielles sont correctement gérées et signalées à l'utilisateur.
+
 
 ## 4.2 Etudiant 2
 

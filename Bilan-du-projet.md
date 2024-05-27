@@ -38,15 +38,15 @@ Les "issues" suivantes ont été créées dans notre repository GitHub pour suiv
 1. **Problème d'affichage sur les petits écrans** : Ajuster le CSS pour une meilleure compatibilité mobile.
 2. **Optimisation des requêtes API** : Réduire les temps de réponse en optimisant les requêtes.
 
-Ces changements ont été motivés par la nécessité de rendre le code plus structuré et facile à maintenir, tout en s'assurant qu'il soit évolutif pour de futures fonctionnalités.
-
 # 2. Points forts du projet
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
 
 ## Global 
 
-## Etudiant 1
+## Mosbah El-Ajmi
+
+Ce projet m'a permis d'apprendre beaucoup de nouvelles choses, notamment l'utilisation de technologies comme MySQL, Node.js et React. La collaboration avec l'équipe a été super, chacun a pu s'exprimer et contribuer efficacement. Je suis vraiment satisfait de ce que nous avons accompli ensemble.
 
 ## Etudiant 2
 

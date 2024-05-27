@@ -67,13 +67,11 @@ La collaboration au sein de notre équipe a été bonne. Nous avons maintenu une
 Problèmes : Parfois, nous avons rencontré des difficultés à coordonner les horaires de réunion en raison des emplois du temps chargés des membres.
 Solutions : Nous avons instauré une règle de communication ouverte où chacun peut signaler s'il a besoin d'aide ou si une tâche est trop lourde. Ainsi, nous pouvons redistribuer les tâches plus équitablement.
 
-## Bilan de l'utilisation de Git
+## [Bilan de l'utilisation de Git](https://github.com/Mosbah-El-Ajmi/GatherGame/wiki/Collaboration-Impl%C3%A9mentation-Outils#31-gestionnaire-de-t%C3%A2ches)
 
-## Bilan de l'utilisation du gestionnaire de tâches
+## [Bilan de l'utilisation du gestionnaire de tâches](https://github.com/Mosbah-El-Ajmi/GatherGame/wiki/Collaboration-Impl%C3%A9mentation-Outils#31-gestionnaire-de-t%C3%A2ches)
 
 ## Temps consacré au projet 
-
-[Tableau à adapter à votre projet sur base de vos timesheets]
 
 | Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
 |---------------|------------|------------|------------|------------|

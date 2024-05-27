@@ -60,13 +60,12 @@ Ce projet m'a permis d'apprendre beaucoup de nouvelles choses, notamment l'utili
 
 # 3. Bilan de la Collaboration
 
+## Bilan de l'organisation du groupe
+
 La collaboration au sein de notre équipe a été bonne. Nous avons maintenu une ambiance positive et chacun a eu l'occasion de s'exprimer et de contribuer. Malgré quelques défis, comme la coordination des horaires de réunion, nous avons su les surmonter grâce à une communication ouverte et à une bonne répartition des tâches.
 
 Problèmes : Parfois, nous avons rencontré des difficultés à coordonner les horaires de réunion en raison des emplois du temps chargés des membres.
 Solutions : Nous avons instauré une règle de communication ouverte où chacun peut signaler s'il a besoin d'aide ou si une tâche est trop lourde. Ainsi, nous pouvons redistribuer les tâches plus équitablement.
-
-
-## Bilan de l'organisation du groupe
 
 ## Bilan de l'utilisation de Git
 

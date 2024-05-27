@@ -22,14 +22,12 @@ Le projet à réaliser pour le client est un jeu qui permettrait à un groupe d'
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](http://35.180.226.61/)
 
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
-* [Fichier de suivi](https://url_to_fill)
-* [Documentation de l'API](https://url_to_fill)
+* [Gestionnaire de tâches](https://github.com/users/Mosbah-El-Ajmi/projects/2/views/1)
+* [Documentation de l'API](https://github.com/Mosbah-El-Ajmi/GatherGame/wiki/API)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ...

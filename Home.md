@@ -22,7 +22,7 @@ Le projet à réaliser pour le client est un jeu qui permettrait à un groupe d'
 
 ## Site du projet
 
-[Accès au site du projet](http://35.180.226.61/)
+[Accès au site du projet](http://gathergame.ddns.net)
 
 
 ## Liens vers les outils

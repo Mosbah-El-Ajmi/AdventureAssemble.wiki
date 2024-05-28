@@ -18,3 +18,5 @@ Elle doit contenir dans cet ordre :
 6) montrer et expliquer ce qui a été mis en place pour tester
 
 # 1. Liens vers les vidéos personnelles
+## Jérôme Verkyndt "Page suivi et validation des missions du joueur"
+Voici le lien de la vidéo de ma US perso: [https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/EXpx0YRwN1BIh9GVil5qoBcBxPiMO68sr2HIsNrHoU1XeA](Video)

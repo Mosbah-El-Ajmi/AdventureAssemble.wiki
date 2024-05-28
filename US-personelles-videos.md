@@ -19,4 +19,4 @@ Elle doit contenir dans cet ordre :
 
 # 1. Liens vers les vidéos personnelles
 ## Jérôme Verkyndt "Page suivi et validation des missions du joueur"
-Voici le lien de la vidéo de ma US perso: [https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/EXpx0YRwN1BIh9GVil5qoBcBxPiMO68sr2HIsNrHoU1XeA](Video)
+Voici le lien de la vidéo de ma US perso: [Video US](https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/EXpx0YRwN1BIh9GVil5qoBcBxPiMO68sr2HIsNrHoU1XeA)

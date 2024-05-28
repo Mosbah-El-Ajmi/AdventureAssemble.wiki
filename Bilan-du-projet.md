@@ -52,7 +52,8 @@ En résumé, nous sommes satisfaits de ce que nous avons accompli ensemble. Ce p
 
 Ce projet m'a permis d'apprendre beaucoup de nouvelles choses, notamment l'utilisation de technologies comme MySQL, Node.js et React. La collaboration avec l'équipe a été super, chacun a pu s'exprimer et contribuer efficacement. Je suis vraiment satisfait de ce que nous avons accompli ensemble.
 
-## Etudiant 2
+## SINGH Harmanpreet
+Ce projet a été une véritable aventure pour moi, une chance incroyable de développer mes compétences dans des domaines aussi passionnants que MySQL, Node.js et React. Travailler au sein de cette équipe a été une expérience exceptionnelle. Chaque membre a brillé à sa manière, contribuant de façon significative à notre succès collectif. Je suis sincèrement impressionné par ce que nous avons réalisé ensemble. En bref, ce projet représente pour moi une source immense de satisfaction et de fierté.
 
 ## Etudiant 3
 

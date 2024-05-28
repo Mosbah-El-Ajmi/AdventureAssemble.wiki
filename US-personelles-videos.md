@@ -22,3 +22,5 @@ Elle doit contenir dans cet ordre :
 Voici le lien de la vidéo de ma US perso: [Video US](https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/EXpx0YRwN1BIh9GVil5qoBcBxPiMO68sr2HIsNrHoU1XeA)
 ## Mosbah El-Ajmi "Formulaire pour proposer une nouvelle mission"
 Voici le lien de la vidéo de ma US perso: [Video US](https://ephec-my.sharepoint.com/:v:/g/personal/he202012_students_ephec_be/EdSbDXhgRstLjVDNQ0rj5XABz70pJ6ctmpfpsd-U5OVmyQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RmLmqe)
+## SINGH Harmanpreet "Dashboard"
+Voici le lien de la vidéo de ma US perso: [Video US](https://ephec.sharepoint.com/:v:/s/d/EQxGqDl2Q_9HnTzR9SJkN2QBjPGPn_mEqVLiI6965vH6bA?e=wvkV7z)

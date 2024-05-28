@@ -99,7 +99,55 @@ Les tests réalisés pour le composant `CreerMissionPage` couvrent les aspects f
 - Les erreurs potentielles sont correctement gérées et signalées à l'utilisateur.
 
 
-## 4.2 Etudiant 2
+## 4.2 SINGH Harmanpreet
+
+## Bilan Personnel de la Réalisation des Tests pour les Composants Graphiques    
+
+### 1. Objectifs des Tests :    
+ Assurer l'intégrité visuelle des composants graphiques.    
+ Garantir la réactivité et l'interactivité des composants en réponse aux actions de l'utilisateur.    
+ Valider la fiabilité de la récupération des données à partir de l'API.     
+***
+
+### 2. Ce que j'ai testé :
+
+
+
+Rendu Initial : J'ai vérifié que les composants Graphiques et Carte sont correctement rendus et présentent les éléments visuels attendus, comme les titres, les valeurs et les icônes, en accord avec les données fournies.     
+Interaction Utilisateur : J'ai testé les interactions de l'utilisateur avec les cartes graphiques en simulant des clics pour étendre et réduire les cartes, m'assurant ainsi que les changements d'état se produisent de manière fluide et conforme aux attentes.      
+Récupération de Données : J'ai validé la récupération et l'affichage des données à partir du contexte et de l'API, en m'assurant que les informations sont correctement actualisées et que les erreurs sont gérées de manière adéquate, garantissant ainsi une expérience utilisateur sans heurts.      
+***
+
+### 3. Lien vers le Code de Test :
+
+Vous pouvez consulter les tests inclus dans les fichiers Graphiques.test.js, carte.test.js et graData.test.js de notre projet.     
+[Carte.test.js](https://github.com/Mosbah-El-Ajmi/GatherGame/blob/main/frontend/src/test/Carte.test.js)          
+[Graphiques.test.js](https://github.com/Mosbah-El-Ajmi/GatherGame/blob/main/frontend/src/test/Graphiques.test.js)    
+[graData.test.js](https://github.com/Mosbah-El-Ajmi/GatherGame/blob/main/frontend/src/test/graData.test.js)     
+
+***
+
+### 4. Nombre de Tests Réalisés et Philosophie des Tests :       
+
+Trois tests principaux ont été réalisés, chacun visant à valider un aspect clé du fonctionnement des composants graphiques :    
+
+Rendu correct des composants Graphiques et Carte.    
+Réactivité et interactivité des cartes graphiques en réponse aux actions de l'utilisateur.    
+Fiabilité de la récupération des données à partir du contexte et de l'API, avec une gestion appropriée des erreurs.   
+
+***
+
+### 5. Tableaux de Valeurs Input/Output :
+
+Pour les tests de rendu initial, aucune valeur d'entrée spécifique n'est nécessaire.    
+Pour les tests d'interaction utilisateur, j'ai utilisé des simulations de clics pour étendre et réduire les cartes.    
+Pour les tests de récupération de données, j'ai simulé les réponses de l'API à l'aide de axios-mock-adapter, couvrant les scénarios de succès et d'échec.    
+
+
+***
+### Conclusion
+
+Ce bilan personnel reflète ma méthodologie de test axée sur la garantie de la qualité et de la performance des composants graphiques de notre application, assurant ainsi une expérience utilisateur optimale.
 
 ## 4.3 Etudiant 3
 

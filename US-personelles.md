@@ -34,4 +34,4 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 Jérôme Verkyndt | JeromeVerkyndt | [Validation des missions](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/issues/4) | [fichier où est implémentée ma US](https://github.com/Mosbah-El-Ajmi/GatherGame/blob/main/frontend/src/components/SuiviMissions.js) 
 Harmanpreet SINGH | Harman2a | [Dashboard](https://github.com/Mosbah-El-Ajmi/GatherGame/issues/41) | [Lien US] 
 Louis Abraham | louis-ab | [Tableau des scores](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/issues/9) | [Lien US] 
-Mosbah El-Ajmi | Mosbah-El-Ajmi | [Proposer des missions](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/issues/42) | [Lien US] 
+Mosbah El-Ajmi | Mosbah-El-Ajmi | [Proposer des missions](https://github.com/Mosbah-El-Ajmi/AdventureAssemble/issues/42) | [Lien US](frontend/src/components/CreerMissionPage.js) 

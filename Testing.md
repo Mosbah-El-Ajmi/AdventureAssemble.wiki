@@ -151,7 +151,7 @@ Ce bilan personnel reflète ma méthodologie de test axée sur la garantie de la
 
 ## 4.3 Abraham Louis
 
-[Lien vers le fichier de test](https://github.com/Mosbah-El-Ajmi/GatherGame/blob/main/frontend/src/test/Table.test.js)
+[Lien vers le fichier Table.test.js](https://github.com/Mosbah-El-Ajmi/GatherGame/blob/main/frontend/src/test/Table.test.js)
 
 ## 4.4 Etudiant 4
 

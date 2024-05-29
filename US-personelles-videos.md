@@ -19,7 +19,7 @@ Elle doit contenir dans cet ordre :
 
 # 1. Liens vers les vidéos personnelles
 ## Jérôme Verkyndt "Page suivi et validation des missions du joueur"
-Voici le lien de la vidéo de ma US perso: [Video US](https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/EXpx0YRwN1BIh9GVil5qoBcBxPiMO68sr2HIsNrHoU1XeA)
+Voici le lien de la vidéo de ma US perso: [Video US](https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/EXpx0YRwN1BIh9GVil5qoBcBw_E3se0QmJt8MrdjcIVf8A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dCbrH9)
 ## Mosbah El-Ajmi "Formulaire pour proposer une nouvelle mission"
 Voici le lien de la vidéo de ma US perso: [Video US](https://ephec-my.sharepoint.com/:v:/g/personal/he202012_students_ephec_be/EdSbDXhgRstLjVDNQ0rj5XABz70pJ6ctmpfpsd-U5OVmyQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RmLmqe)
 ## SINGH Harmanpreet "Dashboard"

@@ -165,3 +165,13 @@ J'ai testé mon API qui récupère les missions d'un joueur grâce à son id. Po
 
 <img width="1040" alt="recup 1" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/c832757a-bdab-4d98-9ca7-f1487e1306b3">
 <img width="1044" alt="recup 2" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/b7cd0a85-2d32-4c74-a7c1-76528d8cb8e6">
+
+J'ai testé aussi les API liés aux boutons validés et abandonnés qui changent le statu de la mission dans la DB. Et elle retourne toute un code 200 donc elle fonctionne correctement.
+
+bouton valider:
+
+<img width="1041" alt="valider" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/75efd8d8-dc2b-49e9-aae7-bbf4e85d33d4">
+
+bouton abandonné:
+
+<img width="1043" alt="abandonner" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/19fb321a-8018-42c3-8ff0-b81b9994a1f2">

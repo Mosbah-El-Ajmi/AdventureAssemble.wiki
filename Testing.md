@@ -153,5 +153,15 @@ Ce bilan personnel reflète ma méthodologie de test axée sur la garantie de la
 
 [Lien vers le fichier Table.test.js](https://github.com/Mosbah-El-Ajmi/GatherGame/blob/main/frontend/src/test/Table.test.js)
 
-## 4.4 Etudiant 4
+## 4.4 Verkyndt Jérôme
 
+### 1. Objectifs des Tests :  
+
+Comme le but de ma user story est d'afficher au joueur ses missions et pouvoir les valider ou les abandonner, j'ai testé les différentes API utilisées dans le front de la page pour voir si elles apportaient les bonnes données sur le front et faisaient les bonnes actions dans la DB.
+
+### 2. Ce que j'ai testé :
+
+J'ai testé mon API qui récupère les missions d'un joueur grâce à son id. Pour le test avec postman, j'ai fait avec "2" comme id du joueur et on peut voir que le back nous renvoie bien les informations des missions du joueur "2".
+
+<img width="1040" alt="recup 1" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/c832757a-bdab-4d98-9ca7-f1487e1306b3">
+<img width="1044" alt="recup 2" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/b7cd0a85-2d32-4c74-a7c1-76528d8cb8e6">

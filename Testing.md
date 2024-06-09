@@ -153,6 +153,11 @@ Ce bilan personnel reflète ma méthodologie de test axée sur la garantie de la
 
 [Lien vers le fichier Table.test.js](https://github.com/Mosbah-El-Ajmi/GatherGame/blob/main/frontend/src/test/Table.test.js)
 
+Ce qui est testé :
+* Le rendu initial
+* Le fait que les colonnes numériques soient bien des nombres
+* Le tri par chaque colonne quand on clique sur le nom de la colonne.
+
 ## 4.4 Verkyndt Jérôme
 
 ### 1. Objectifs des Tests :  

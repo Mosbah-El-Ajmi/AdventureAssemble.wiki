@@ -151,6 +151,8 @@ Ce bilan personnel reflète ma méthodologie de test axée sur la garantie de la
 
 ## 4.3 Abraham Louis
 
+### Tests unitaires sur la page de classement
+
 [Lien vers le fichier Table.test.js](https://github.com/Mosbah-El-Ajmi/GatherGame/blob/main/frontend/src/test/Table.test.js)
 
 Ce qui est testé :

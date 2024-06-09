@@ -21,3 +21,7 @@ On ajoute aussi un salt au mot de passe pour protéger des attaques par dictionn
 Exemple, dans la base de donnée :
 
 ![aaazz](https://github.com/Mosbah-El-Ajmi/GatherGame/assets/147056896/92ecfb72-28f2-41ad-a723-1d6b4adc155e)
+
+# Mise en place de HTTPS
+
+Sur notre site web, nous avons mis en place le protocole HTTPS pour assurer la sécurité des échanges de données, tant pour le frontend que pour le backend. Cette mise à jour a été réalisée grâce à Certbot, un outil qui simplifie l'obtention et la gestion des certificats de sécurité. Nous avons également dû sécuriser le backend en HTTPS pour permettre au frontend de communiquer avec lui sans problème, une exigence de Certbot pour assurer une sécurité complète. Ce système garantit que les informations de nos visiteurs sont cryptées et sécurisées lorsqu'elles transitent sur Internet.

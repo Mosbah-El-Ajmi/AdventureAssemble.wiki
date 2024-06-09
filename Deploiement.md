@@ -16,6 +16,9 @@ Premièrement, en plus d'offrir une grande gamme de services avec des possibilit
 
 ## 2. Technique de déploiement
 
+<img width="1029" alt="deploy sh" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/58bf09e2-867c-4d55-8f9e-049946baccea">
+
+
 Front-end : Notre front-end, développé avec React, est hébergé sur un VPS (AWS) configuré avec Nginx. Nginx est utilisé pour sa performance et sa fiabilité en tant que serveur web et reverse proxy.
 
 Back-end : Le back-end, écrit en Node.js, est également déployé sur un VPS (AWS) distinct sous Nginx pour une gestion efficace des requêtes et une meilleure sécurité.

@@ -55,7 +55,9 @@ Ce projet m'a permis d'apprendre beaucoup de nouvelles choses, notamment l'utili
 ## SINGH Harmanpreet
 Ce projet a été une véritable aventure pour moi, une chance incroyable de développer mes compétences dans des domaines aussi passionnants que MySQL, Node.js et React. Travailler au sein de cette équipe a été une expérience exceptionnelle. Chaque membre a brillé à sa manière, contribuant de façon significative à notre succès collectif. Je suis sincèrement impressionné par ce que nous avons réalisé ensemble. En bref, ce projet représente pour moi une source immense de satisfaction et de fierté.
 
-## Etudiant 3
+## Abraham Louis
+
+J'ai beaucoup après sur le développement web ainsi que sur le travail en équipe durant ce projet. On a pu travailler au développement d'une application web du début à la fin et voir le résultat final. Je suis content qu'on ai peu finir ce projet étant donné le timing serré vers la fin.
 
 ## Etudiant 4
 

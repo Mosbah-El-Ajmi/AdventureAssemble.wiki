@@ -20,8 +20,8 @@ Pour notre back, le code est organisé dans plusieurs dossiers.
 
 ## 1.2 Diagramme de classes UML
 
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
+<img width="791" alt="uml dev3" src="https://github.com/Mosbah-El-Ajmi/GatherGame/assets/92804246/2606883a-c0f3-46ba-ac6b-b7298b395094">
+
 
 # 2. Schémas, diagrammes et infos
 
